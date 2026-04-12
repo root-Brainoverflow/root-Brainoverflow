@@ -1,7 +1,7 @@
 <h1 align="center">👾Welcome to My GitHub👾</h1>
 
 <p align="center">
-  <strong>Mason Jeon / Brainoverflow</strong>
+  <strong>Woojin Jeon / Brainoverflow</strong>
 </p>
 
 <p align="center">
