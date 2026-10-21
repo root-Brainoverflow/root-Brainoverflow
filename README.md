@@ -40,6 +40,7 @@
 ### 📌 Published CVEs
 - **CVE-2023-50245** | CVSS 9.8 / CWE-120 / Buffer Copy without Checking Size of Input  
 - **CVE-2025-53015** | CVSS 7.5 / CWE-835 / XMP profile write triggers hang due to unbounded loop
+- **CVE-2026-111768** | CVSS 7.5 / CWE-770 / MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation
 
 ---
 
