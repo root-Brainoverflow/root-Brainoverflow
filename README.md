@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
+  <code>AI Researcher</code> |
   <code>Vulnerability Hunter</code> |
   <code>Malware Analyst(Sigma)</code> |
-  <code>Network Defender</code> |
-  <code>Machine Learning Explorer</code><br>
+  <code>Network Defender</code><br>
 </p>
 
 ---
